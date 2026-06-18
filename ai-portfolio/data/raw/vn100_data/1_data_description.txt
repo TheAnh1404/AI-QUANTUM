@@ -1,0 +1,49 @@
+Mô tả dữ liệu VN100 (OHLCV)
+
+Bộ dữ liệu này chứa dữ liệu lịch sử dạng OHLCV (Open - High - Low - Close - Volume) của các cổ phiếu thuộc chỉ số VN100.
+
+Số lượng dự liệu:
+Hàng: 223,345
+Mã cổ phiếu: 100
+
+Các trường dữ liệu:
+
+time:
+- Thời gian hoặc ngày giao dịch của bản ghi
+- Định dạng: YYYY-MM-DD
+- Đại diện cho một phiên giao dịch (một cây nến)
+
+open:
+- Giá mở cửa của cổ phiếu trong phiên
+- Là mức giá đầu tiên khi thị trường bắt đầu giao dịch
+
+high:
+- Giá cao nhất trong phiên giao dịch
+- Thể hiện mức đỉnh của lực mua trong ngày
+
+low:
+- Giá thấp nhất trong phiên giao dịch
+- Thể hiện mức đáy của áp lực bán trong phiên
+
+close:
+- Giá đóng cửa của cổ phiếu
+- Giá quan trọng nhất trong phân tích kỹ thuật và tính lợi nhuận
+
+volume:
+- Khối lượng giao dịch trong phiên
+- Số lượng cổ phiếu được mua bán trong ngày
+- Dùng để đo thanh khoản thị trường
+
+ticker:
+- Mã cổ phiếu (ví dụ: VCB, BID, VNM,...)
+- Xác định dữ liệu thuộc công ty nào trong rổ VN100
+
+Tổng quan:
+Mỗi dòng dữ liệu tương ứng với một phiên giao dịch của một cổ phiếu trong chỉ số VN100.
+
+Ứng dụng:
+- Phân tích kỹ thuật (RSI, MACD, MA,...)
+- Xây dựng mô hình dự đoán giá cổ phiếu
+- Tạo đặc trưng (return, volatility, momentum)
+- Tối ưu danh mục đầu tư (portfolio)
+- Giảm chiều dữ liệu (PCA, clustering)

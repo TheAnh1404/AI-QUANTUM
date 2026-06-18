@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Large data files (to avoid GitHub warnings/limits)
+ai-portfolio/data/processed/stock_data_clean.csv
+ai-portfolio/data/processed/stock_data_processed.csv
